@@ -16,7 +16,7 @@ Download [Java Cryptography Extension (JCE)](http://www.oracle.com/technetwork/j
 Alternative to these steps, you can use the EGit Team Provider that comes with Eclipse:
 * In Eclipse, go to 'Window->Perspective->Open Perspective->Other' and select Git'
 * In Git Perspective, under Git Repositories View click 'Clone Git Repository':  
- ![Git Repositories](wiki/assets/Git_Repositories.PNG) -> ![Clone](wiki/assets/Clone.PNG)
+ ![Git Repositories](assets/Git_Repositories.PNG) -> ![Clone](assets/Clone.PNG)
 * Copy the [Clone URL](https://github.com/learning-layers/Expert-Identification-Service.git) to URI, fill the Authentication part, click next, choose master branch and click next, choose where do you want to download the code and click finish.
 
 ## 3. Get Dependencies 
