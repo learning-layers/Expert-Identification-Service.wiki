@@ -1,20 +1,24 @@
-In this tutorial, you will understand how to upload a dataset to the server and start using 
-expert recommendation service to recommend experts from the dataset. 
+To store the data we need a MySQL database. In this tutorial, you will understand how to create a MySQL database in Windows.
 
-## 1. Create Database  
-To store the data we need a MySQL database. To create one in Windows:
+## 1. Install MySQL  
 
 * Download the MySQL installer for Windows from [here](https://dev.mysql.com/downloads/installer/).
 * Install it according to instructions and your own preferences (you will at least need MySQL Server and MySQL Workbench for this tutorial).
 * Make sure MySQL Server is running by opening Services in Windows, selection MySQL and clicking start if it is not running already.  
 ![MySQL Server](assets/server_running.PNG)
+
+## 2. Create a Schema  
 * Open MySQL Workbench and connect to your 'Local instance' on the main page. On the left under 'Schemas', right-click and 'Create Schema'.  
 ![Create Schema](assets/schemas.PNG)
 * Name it as you like and apply.
+
+## 3. Create a User for the Schema 
 * Now go to'Management' tab on the left and open 'Users and Privileges'
 * Click 'Add Account', Fill 'Login Name' and 'Password' under 'Login' then go to 'Schema Privileges'. Click 'Add-Entry', choose the schema you created before in 'Selected Schema'. Give all privileges by clicking 'Select All', then apply changes.  
 ![UserLogin](assets/user_login.PNG)
 ![UserPrivileges](assets/user_privileges.PNG)
+
+## 4. Set Up a Connection 
 * Return to main page and click setup new connection (plus button).  
 ![New Connection](assets/new_connection.PNG)
 * Name the connection as you see fit, change the 'Username' to the user you just created and click okay.  
