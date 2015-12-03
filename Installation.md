@@ -1,5 +1,3 @@
-# **Installation**
-
 EIS is a las2peer service, so for further understanding of we suggest to check out [the tutorial](https://github.com/rwth-acis/LAS2peer-Template-Project/wiki) on las2peer services.
 
 ## 1. Requirements
