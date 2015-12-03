@@ -16,7 +16,7 @@ To store the data we need a MySQL database. To create one in Windows:
 ![New Connection](assets/new_connection.PNG)
 * Name the connection as you see fit and click okay.  
 ![SetupConnection](assets/setup_connection.PNG)
-* Make sure MySQL Server is running by opening Services in Windows, selection MySQL and clicking start if it is not running already.
+* Make sure MySQL Server is running by opening Services in Windows, selection MySQL and clicking start if it is not running already.  
 ![MySQL Server](assets/server_running.PNG)
 * Open the new connection, on the left under SCHEMAS, right-click and 'Create Schema'.
 * Name it as you like and apply.
