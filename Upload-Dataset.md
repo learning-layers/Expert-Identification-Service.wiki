@@ -47,7 +47,8 @@ Now that everything is ready, we can use available algorithms to get the results
 * CA_PR: Community Aware Page Rank,
 * CA_HITS: Community Aware HITS.  
 
-To apply algorithms we need to send a POST request with dataset id and algorithm name as path parameters, query as a content parameter, and following configurations as query paramaters: evaluation, visualization, alpha, intra. All the configuration has default values, so it can be skipped.  
+To apply algorithms we need to send a POST request with dataset id and algorithm name as path parameters, query as a content parameter, and following configurations as query paramaters: evaluation, visualization, alpha, intra. All the configuration has default values, so it can be skipped. Query is the string you want to get information about, in our fitness dataset, 'muscle' could be an example query:  
 _BASE_PATH/ers/datasets/{datasetId}/algorithms/{algorithmName}_
 
 ![Apply Algorithm Request](assets/algo_request.PNG)
+![Apply Algorithm Response](assets/algo_response.PNG)
