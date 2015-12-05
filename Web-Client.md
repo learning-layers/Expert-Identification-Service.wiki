@@ -1,1 +1,1 @@
-.
+In this part of tutorial, how to run the web client of EIS on your machine will be shown. We will use Tomcat server with Eclipse to run the client, but other servers can be used.
