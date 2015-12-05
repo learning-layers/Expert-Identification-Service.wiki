@@ -42,10 +42,12 @@ _BASE_PATH/ers/datasets/{datasetId}/semantics_
 
 ## 7. Applying Algorithms - Results
 Now that everything is ready, we can use available algorithms to get the results. Here are the list of available algorithms (default is Page Rank):  
-* PAGE_RANK: Page Rank
-* HITS: HITS
-* CA_PR: Community Aware Page Rank
-* CA_HITS: Community Aware HITS
-To apply algorithms we need to send a POST request with dataset id and algorithm name as path parameters, query as a content parameter, and following configurations as query paramaters: evaluation, visualization, alpha, intra.
+* PAGE_RANK: Page Rank,
+* HITS: HITS,
+* CA_PR: Community Aware Page Rank,
+* CA_HITS: Community Aware HITS.  
+
+To apply algorithms we need to send a POST request with dataset id and algorithm name as path parameters, query as a content parameter, and following configurations as query paramaters: evaluation, visualization, alpha, intra. All the configuration has default values, so it can be skipped.  
+_BASE_PATH/ers/datasets/{datasetId}/algorithms/{algorithmName}_
 
 ![Apply Algorithm Request](assets/algo_request.PNG)
