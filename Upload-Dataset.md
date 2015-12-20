@@ -64,5 +64,5 @@ _BASE_PATH/ers/datasets/{datasetId}/algorithms/{algorithmName}_
 ![Apply Algorithm Request](assets/algo_request.PNG)
 ![Apply Algorithm Response](assets/algo_response.PNG)
 
-## 8. Rest of the End Points
+## 9. Rest of the End Points
 For the rest of the available endpoints or to check all in more detail, EIS is available with Swagger. Check [[End Points with Swagger|Swagger]].
