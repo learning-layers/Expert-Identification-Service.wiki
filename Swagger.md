@@ -9,7 +9,7 @@ _BASE_PATH/swagger.json_
 This JSON text has detailed information about all the endpoints in EIS. However, there is a better way to look at this with the help of Swagger Petstore.
 
 ## 2. Swagger UI.
-For a better visualization of the endpoints, go to [Swagger Petstore](http://petstore.swagger.io/) and while your service us running give `_BASE_PATH/ers/swagger.json_` as the input for explore. The results is a good visual representation of all the endpoints in EIS service.  
+For a better visualization of the endpoints, go to [Swagger Petstore](http://petstore.swagger.io/) and while your service us running give `_BASE_PATH/swagger.json_` as the input for explore. The results is a good visual representation of all the endpoints in EIS service.  
 ![Prepare Dataset Request](assets/swagger_petstore.PNG)
 ![Prepare Dataset Request](assets/swagger_petstore_post.PNG)  
 
