@@ -2,7 +2,7 @@ Swagger is a framework created for documentation and visualization of RESTful we
 
 ## 1. Get the Swagger JSON
 EIS has an endpoint to get the swagger documentation in JSON format. To get it, we need to send following GET request.  
-_BASE_PATH/ers/swagger.json_  
+_BASE_PATH/swagger.json_  
 ![Prepare Dataset Request](assets/swagger_request.PNG)
 ![Prepare Dataset Request](assets/swagger_response.PNG)  
 
