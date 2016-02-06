@@ -13,7 +13,7 @@ In this part of tutorial, how to run the web client of EIS on your machine will 
 Codes for the Front End is in the frontend folder of the project. We need to set Tomcat to see this folder.
 * Double click on the Tomcat Server icon in Servers View, and go to 'Modules' tab.
 * Click 'Add External Module', for 'Document Base' browse to the location of frontend folder in the project.
-* Enter 'ers' for 'Path' and click ok.
+* Enter 'ersfrontend' for 'Path' and click ok.
 * Go to 'Overview' tab, change 'HTTP/1.1' port to '8081' under 'Ports', as '8080' is already used for the service.
 * Save the file, then start Tomcat Server from Server View.
 
